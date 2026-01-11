@@ -1,0 +1,20 @@
+{
+    "mcpServers": {
+        "ros2-mcp": {
+        "type": "local",
+            "command": "uv",
+            "args": [
+                 "--directory",
+        "/home/hawk45/tools/ros2-mcp-server",
+        "run",
+        "bash",
+        "-c",
+        "export ROS_LOG_DIR=/tmp && source /opt/ros/humble/setup.bash && python3 /home/hawk45/tools/ros2-mcp-server/ros2-mcp-server.py"
+            ],
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            },
+        "transport": "stdio"
+        }
+    }
+}
